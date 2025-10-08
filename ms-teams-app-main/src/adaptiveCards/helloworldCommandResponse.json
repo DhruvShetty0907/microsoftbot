@@ -1,0 +1,26 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "body": [
+    {
+      "type": "TextBlock",
+      "size": "Large",
+      "weight": "Bolder",
+      "text": "👋 Hello World"
+    },
+    {
+      "type": "TextBlock",
+      "text": "Welcome to your Teams Workflow Bot! Click the button below to trigger the **Do Stuff** action.",
+      "wrap": true
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Execute",
+      "title": "Do Stuff",
+      "verb": "doStuff",
+      "data": { "source": "helloWorldCommand" }
+    }
+  ]
+}
